@@ -1,1 +1,5 @@
-add table
+| Eclipse Release Name | Windows Platform | Papyrus Release Number<br>software download<br>(update site)<br>[change list] | Eclipse+Papyrus<br>Package Download | Comments |
+| -- | -- | -- | -- | -- |
+| [Oxygen (4.7.2)](https://www.eclipse.org/downloads/packages/release/oxygen/3a/eclipse-modeling-tools) | 32 bit / 64 bit | [3.4.0](http://www.eclipse.org/downloads/download.php?file=/modeling/mdt/papyrus/downloads/drops/3.4.0/R201805210318/Papyrus-Update-3.4.0.zip&protocol=http)<br>([3.4.0](https://download.eclipse.org/modeling/mdt/papyrus/updates/releases/oxygen/3.4.0/))<br>[[3.4.0](https://projects.eclipse.org/projects/modeling.mdt.papyrus/releases/3.4.0)] |  | Used for writing the Papyrus Guidelines |
+| [Photon (4.8)](https://www.eclipse.org/downloads/packages/release/photon/r/eclipse-modeling-tools) | 32 bit / 64 bit | [4.0.0](http://www.eclipse.org/downloads/download.php?file=/modeling/mdt/papyrus/downloads/drops/4.0.0/R201806130534/Papyrus-Update-4.0.0.zip&protocol=http)<br>([4.0.0](http://download.eclipse.org/modeling/mdt/papyrus/updates/releases/photon))<br>[[4.0.0](https://projects.eclipse.org/projects/modeling.mdt.papyrus/releases/4.0.0)] |  | Never used |
+
