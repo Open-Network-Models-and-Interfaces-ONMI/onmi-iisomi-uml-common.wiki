@@ -29,8 +29,11 @@ This update site can also be used for installing Gendoc in Papyrus 7.1.0.
 
   ## Installing Guidelines
 Go to _Help_ -> _Install New Software..._<br>
+
 <img width="390" height="343" alt="2026-03-12 17_54_31-" src="https://github.com/user-attachments/assets/cddba5e6-25ba-488d-96d6-1a4997085fb0" /><br><br>
 Paste the Update Site Link into the _Work with:_ field and check the whole Gendoc software<br>
-<img width="1082" height="830" alt="2026-03-12 17_57_13-Install" src="https://github.com/user-attachments/assets/abe0fc1c-6f28-4c19-9401-d29f4a01b3e7" /><br><br>
+
+<img width="869" height="705" alt="2026-03-13 17_06_01-Install" src="https://github.com/user-attachments/assets/1117d8ec-8420-47c5-99f2-4cec90eb481a" />
+<br><br>
 Then click _Next >_ and follow the instructions. 
 
