@@ -35,5 +35,6 @@ Paste the Update Site Link into the _Work with:_ field and check the whole Gendo
 
 <img width="869" height="705" alt="2026-03-13 17_06_01-Install" src="https://github.com/user-attachments/assets/1117d8ec-8420-47c5-99f2-4cec90eb481a" />
 <br><br>
+
 Then click _Next >_ and follow the instructions. 
 
